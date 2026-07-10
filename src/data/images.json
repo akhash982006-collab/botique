@@ -1,0 +1,25 @@
+{
+  "heroBanner": {
+    "title": "Where Heritage meets Elegance",
+    "subtitle": "The Palace Chapter · Volume XII",
+    "description": "Couture crafted for the moments that outlive us. Discover the new bridal chapter, woven in gold and quiet fire.",
+    "image": "https://i.pinimg.com/1200x/63/5b/0b/635b0b6b50c7c8d0e60946376b6f3f6f.jpg",
+    "images": [
+      "https://i.pinimg.com/1200x/63/5b/0b/635b0b6b50c7c8d0e60946376b6f3f6f.jpg",
+      "https://i.pinimg.com/1200x/f8/32/3c/f8323c28e084c3f80f1da8378ce60422.jpg"
+    ],
+    "ctaText": "Explore Collection",
+    "ctaHref": "/shop",
+    "alt": "Bridal couture in a heritage palace setting"
+  },
+  "occasionBanner": {
+    "title": "Dressed for the ceremony",
+    "description": "From the first mehendi to the reception's final embrace, every silhouette is composed for its moment.",
+    "image": "https://i.pinimg.com/1200x/f8/32/3c/f8323c28e084c3f80f1da8378ce60422.jpg",
+    "alt": "Wedding ceremony couture scene"
+  },
+  "fallback": {
+    "image": "https://i.pinimg.com/736x/1a/a2/50/1aa250091dcd5cfe7ffc361cedeba63b.jpg",
+    "alt": "Fashion atelier placeholder image"
+  }
+}

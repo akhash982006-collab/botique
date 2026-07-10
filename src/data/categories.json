@@ -1,0 +1,37 @@
+[
+  {
+    "id": "bridal",
+    "title": "Bridal",
+    "description": "Redefined bridal silhouettes in silk, velvet and heirloom embroidery.",
+    "image": "https://i.pinimg.com/736x/8a/4f/94/8a4f949b6d1bf98ef6217c06eb22e7b0.jpg",
+    "href": "/shop"
+  },
+  {
+    "id": "silk-sarees",
+    "title": "Silk Sarees",
+    "description": "Kanchipuram and Banarasi silks elevated with handwoven gold borders.",
+    "image": "https://i.pinimg.com/1200x/87/26/fb/8726fb8b9cf2b99cad20cbe0d595afc9.jpg",
+    "href": "/shop"
+  },
+  {
+    "id": "designer-lehengas",
+    "title": "Lehengas",
+    "description": "Dramatic silhouettes with artisanal embroidery for modern brides.",
+    "image": "https://i.pinimg.com/736x/c8/a8/bc/c8a8bcec8489e9871681249b9c88dca2.jpg",
+    "href": "/shop"
+  },
+  {
+    "id": "festive",
+    "title": "Festive",
+    "description": "Festive ensembles for Navratri, Diwali and family celebrations.",
+    "image": "https://i.pinimg.com/736x/36/c5/2a/36c52a0c0cb89a8084a0404370f558d9.jpg",
+    "href": "/shop"
+  },
+  {
+    "id": "menswear",
+    "title": "Menswear",
+    "description": "Sherwanis and bandhgalas crafted for the groom and close family.",
+    "image": "https://i.pinimg.com/736x/1a/a2/50/1aa250091dcd5cfe7ffc361cedeba63b.jpg",
+    "href": "/shop"
+  }
+]

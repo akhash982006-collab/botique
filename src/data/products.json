@@ -1,0 +1,116 @@
+[
+  {
+    "id": "aisha-lehenga",
+    "name": "Aisha Bridal Lehenga",
+    "price": "₹ 4,85,000",
+    "fabric": "Silk · Gold Zardozi",
+    "collection": "Designer Lehengas",
+    "category": "bridal",
+    "heroImage": "https://i.pinimg.com/736x/8a/4f/94/8a4f949b6d1bf98ef6217c06eb22e7b0.jpg",
+    "gallery": [
+      "https://i.pinimg.com/736x/8a/4f/94/8a4f949b6d1bf98ef6217c06eb22e7b0.jpg",
+      "https://i.pinimg.com/1200x/63/44/92/634492b1bb623af38cd79dc531444fe1.jpg",
+      "https://i.pinimg.com/736x/c8/a8/bc/c8a8bcec8489e9871681249b9c88dca2.jpg",
+      "https://i.pinimg.com/736x/36/c5/2a/36c52a0c0cb89a8084a0404370f558d9.jpg"
+    ],
+    "description": "A ceremonial blush lehenga layered with gold zardozi and antique motifs, designed for the first wedding night.",
+    "craft": "Three hundred hours of hand-placed zardozi and metallic thread finished by master karigars in Lucknow.",
+    "styling": "Pair with a hand-cut velvet choli and polki jewellery for the reception evening.",
+    "href": "/shop/aisha-lehenga"
+  },
+  {
+    "id": "shalini-saree",
+    "name": "Shalini Kanchipuram Saree",
+    "price": "₹ 1,20,000",
+    "fabric": "Handloom Kanchipuram silk",
+    "collection": "Bridal Sarees",
+    "category": "silk-sarees",
+    "heroImage": "https://i.pinimg.com/736x/0c/59/54/0c595425995f9f810491a8ccc4995f4e.jpg",
+    "gallery": [
+      "https://i.pinimg.com/736x/0c/59/54/0c595425995f9f810491a8ccc4995f4e.jpg",
+      "https://i.pinimg.com/1200x/87/26/fb/8726fb8b9cf2b99cad20cbe0d595afc9.jpg",
+      "https://i.pinimg.com/736x/36/c5/2a/36c52a0c0cb89a8084a0404370f558d9.jpg",
+      "https://i.pinimg.com/736x/1a/a2/50/1aa250091dcd5cfe7ffc361cedeba63b.jpg"
+    ],
+    "description": "A deep maroon Kanchipuram saree with temple motifs and a signature gold zari border, woven for the bridal entrance.",
+    "craft": "Woven on wooden looms in Tamil Nadu and finished with pure zari motifs inspired by ancient temple architecture.",
+    "styling": "Wear with antique gold jewellery and a soft floral hair bun for a timeless bridal silhouette.",
+    "href": "/shop/shalini-saree"
+  },
+  {
+    "id": "meher-lehenga",
+    "name": "Meher Emerald Lehenga",
+    "price": "₹ 3,95,000",
+    "fabric": "Velvet · Zari",
+    "collection": "Wedding Ensembles",
+    "category": "bridal",
+    "heroImage": "https://i.pinimg.com/736x/c8/a8/bc/c8a8bcec8489e9871681249b9c88dca2.jpg",
+    "gallery": [
+      "https://i.pinimg.com/736x/c8/a8/bc/c8a8bcec8489e9871681249b9c88dca2.jpg",
+      "https://i.pinimg.com/736x/36/c5/2a/36c52a0c0cb89a8084a0404370f558d9.jpg",
+      "https://i.pinimg.com/736x/1a/a2/50/1aa250091dcd5cfe7ffc361cedeba63b.jpg",
+      "https://i.pinimg.com/736x/8a/4f/94/8a4f949b6d1bf98ef6217c06eb22e7b0.jpg"
+    ],
+    "description": "An emerald velvet lehenga finished with dense gold zari and floral aari embroidery for the second-night reception.",
+    "craft": "Hand-embroidered motifs in metallic thread and glass beads by the atelier's evening couture team.",
+    "styling": "Complete with an ivory velvet dupatta and kundan choker to balance the jewel-tone drama.",
+    "href": "/shop/meher-lehenga"
+  },
+  {
+    "id": "noor-anarkali",
+    "name": "Noor Champagne Anarkali",
+    "price": "₹ 1,85,000",
+    "fabric": "Silk Organza",
+    "collection": "Festive Collections",
+    "category": "festive",
+    "heroImage": "https://i.pinimg.com/736x/36/c5/2a/36c52a0c0cb89a8084a0404370f558d9.jpg",
+    "gallery": [
+      "https://i.pinimg.com/736x/36/c5/2a/36c52a0c0cb89a8084a0404370f558d9.jpg",
+      "https://i.pinimg.com/736x/1a/a2/50/1aa250091dcd5cfe7ffc361cedeba63b.jpg",
+      "https://i.pinimg.com/736x/8a/4f/94/8a4f949b6d1bf98ef6217c06eb22e7b0.jpg",
+      "https://i.pinimg.com/1200x/63/44/92/634492b1bb623af38cd79dc531444fe1.jpg"
+    ],
+    "description": "A champagne organza anarkali with rose-gold sequined florals, tailored for sangeet evenings and festive gatherings.",
+    "craft": "Each sequin and floral motif is embroidered by hand across the bodice and train.",
+    "styling": "Style with rose-gold jhumkas and a soft dupatta drape for celebratory sparkle.",
+    "href": "/shop/noor-anarkali"
+  },
+  {
+    "id": "raghav-sherwani",
+    "name": "Raghav Emerald Sherwani",
+    "price": "₹ 2,45,000",
+    "fabric": "Banarasi Brocade",
+    "collection": "Wedding Ensembles",
+    "category": "menswear",
+    "heroImage": "https://i.pinimg.com/736x/1a/a2/50/1aa250091dcd5cfe7ffc361cedeba63b.jpg",
+    "gallery": [
+      "https://i.pinimg.com/736x/1a/a2/50/1aa250091dcd5cfe7ffc361cedeba63b.jpg",
+      "https://i.pinimg.com/736x/8a/4f/94/8a4f949b6d1bf98ef6217c06eb22e7b0.jpg",
+      "https://i.pinimg.com/1200x/63/44/92/634492b1bb623af38cd79dc531444fe1.jpg",
+      "https://i.pinimg.com/736x/c8/a8/bc/c8a8bcec8489e9871681249b9c88dca2.jpg"
+    ],
+    "description": "A groom's sherwani in emerald Banarasi brocade, tailored with a structured bandh gala silhouette for the mandap.",
+    "craft": "Handwoven brocade with real zari and finished with mother-of-pearl buttons and concealed stitch details.",
+    "styling": "Wear with ivory churidar trousers and a silk safa for festive men’s ceremony dressing.",
+    "href": "/shop/raghav-sherwani"
+  },
+  {
+    "id": "kesar-blouse",
+    "name": "Kesar Embroidered Blouse",
+    "price": "₹ 65,000",
+    "fabric": "Silk · Hand Embroidery",
+    "collection": "Bridal Sarees",
+    "category": "blouses",
+    "heroImage": "https://i.pinimg.com/1200x/63/5b/0b/635b0b6b50c7c8d0e60946376b6f3f6f.jpg",
+    "gallery": [
+      "https://i.pinimg.com/1200x/63/5b/0b/635b0b6b50c7c8d0e60946376b6f3f6f.jpg",
+      "https://i.pinimg.com/1200x/f8/32/3c/f8323c28e084c3f80f1da8378ce60422.jpg",
+      "https://i.pinimg.com/736x/8a/4f/94/8a4f949b6d1bf98ef6217c06eb22e7b0.jpg",
+      "https://i.pinimg.com/1200x/63/44/92/634492b1bb623af38cd79dc531444fe1.jpg"
+    ],
+    "description": "A saffron silk blouse with delicate hand-embroidery, designed to pair with silk sarees and lehengas alike.",
+    "craft": "Miniature zardozi and bullion knot embroidery finished on a custom-fitted blouse frame.",
+    "styling": "Pair with a rich silk saree and oversized jhumkas for a contemporary bridal look.",
+    "href": "/shop/kesar-blouse"
+  }
+]

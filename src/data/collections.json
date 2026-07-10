@@ -1,0 +1,42 @@
+[
+  {
+    "id": "designer-lehengas",
+    "title": "Designer Lehengas",
+    "subtitle": "The Palace Collection",
+    "description": "A couture edit of hand-embroidered lehengas for weddings, receptions and heritage events.",
+    "image": "https://i.pinimg.com/736x/8a/4f/94/8a4f949b6d1bf98ef6217c06eb22e7b0.jpg",
+    "href": "/shop"
+  },
+  {
+    "id": "bridal-sarees",
+    "title": "Bridal Sarees",
+    "subtitle": "The Heirloom Edit",
+    "description": "Kanchipuram silks and handcrafted borders, finished for the bride who wants both grace and drama.",
+    "image": "https://i.pinimg.com/736x/0c/59/54/0c595425995f9f810491a8ccc4995f4e.jpg",
+    "href": "/shop"
+  },
+  {
+    "id": "kanchipuram-silk-sarees",
+    "title": "Kanchipuram Silk Sarees",
+    "subtitle": "Temple Gold Weaves",
+    "description": "Timeless weaves from the streets of Kanchipuram, with temple motifs and rich zari borders.",
+    "image": "https://i.pinimg.com/1200x/87/26/fb/8726fb8b9cf2b99cad20cbe0d595afc9.jpg",
+    "href": "/shop"
+  },
+  {
+    "id": "festive-collections",
+    "title": "Festive Collections",
+    "subtitle": "Diwali · Karva Chauth",
+    "description": "A palette of jewel tones, metallic embroidery and luxurious textiles for celebration wardrobes.",
+    "image": "https://i.pinimg.com/736x/36/c5/2a/36c52a0c0cb89a8084a0404370f558d9.jpg",
+    "href": "/shop"
+  },
+  {
+    "id": "wedding-ensembles",
+    "title": "Wedding Ensembles",
+    "subtitle": "Ceremonial Edit",
+    "description": "Handpicked ensembles designed for the bride, groom and wedding guests with equal reverence.",
+    "image": "https://i.pinimg.com/736x/1a/a2/50/1aa250091dcd5cfe7ffc361cedeba63b.jpg",
+    "href": "/shop"
+  }
+]

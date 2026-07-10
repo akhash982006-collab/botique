@@ -1,0 +1,37 @@
+[
+  {
+    "id": "gallery-1",
+    "image": "https://i.pinimg.com/736x/36/c5/2a/36c52a0c0cb89a8084a0404370f558d9.jpg",
+    "alt": "Boutique fashion editorial in soft light"
+  },
+  {
+    "id": "gallery-2",
+    "image": "https://i.pinimg.com/736x/1a/a2/50/1aa250091dcd5cfe7ffc361cedeba63b.jpg",
+    "alt": "Luxury couture details and gowns"
+  },
+  {
+    "id": "gallery-3",
+    "image": "https://i.pinimg.com/1200x/63/5b/0b/635b0b6b50c7c8d0e60946376b6f3f6f.jpg",
+    "alt": "Bridal couture showcased in a studio"
+  },
+  {
+    "id": "gallery-4",
+    "image": "https://i.pinimg.com/1200x/f8/32/3c/f8323c28e084c3f80f1da8378ce60422.jpg",
+    "alt": "Editorial fashion photograph with warm tones"
+  },
+  {
+    "id": "gallery-5",
+    "image": "https://i.pinimg.com/736x/8a/4f/94/8a4f949b6d1bf98ef6217c06eb22e7b0.jpg",
+    "alt": "Designer ensemble styled for a luxury boutique"
+  },
+  {
+    "id": "gallery-6",
+    "image": "https://i.pinimg.com/1200x/63/44/92/634492b1bb623af38cd79dc531444fe1.jpg",
+    "alt": "Handcrafted designer fashion details"
+  },
+  {
+    "id": "gallery-7",
+    "image": "https://i.pinimg.com/736x/1a/a2/50/1aa250091dcd5cfe7ffc361cedeba63b.jpg",
+    "alt": "Luxury couture editorial detail"
+  }
+]
